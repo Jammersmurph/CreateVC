@@ -1,13 +1,14 @@
 name = "Sodium Extra"
-filename = "sodium-extra-neoforge-0.9.6-beta.2+mc1.21.1.jar"
+filename = "sodium-extra-neoforge-0.9.5+mc1.21.1.jar"
 side = "client"
+pin = true
 
 [download]
-url = "https://cdn.modrinth.com/data/PtjYWJkn/versions/ET3GQTqe/sodium-extra-neoforge-0.9.6-beta.2%2Bmc1.21.1.jar"
+url = "https://cdn.modrinth.com/data/PtjYWJkn/versions/T819dLGI/sodium-extra-neoforge-0.9.5%2Bmc1.21.1.jar"
 hash-format = "sha512"
-hash = "0f0e38a436d92e1d2ce4416c98ac50d6d0ffbfeb3cd13924cd2e52778fe35ecb70bbcd45c37dfe11192aa33b19f8308101ea34bcce25939e002784acf22b5d4c"
+hash = "1f213565e110e39a3e70ce5327f31448b301d2365f7ea281e06535169fd088f7d635370db7417adc927b1278eaefd75c77def7519395408ed0f86f6be240c076"
 
 [update]
 [update.modrinth]
 mod-id = "PtjYWJkn"
-version = "ET3GQTqe"
+version = "T819dLGI"
