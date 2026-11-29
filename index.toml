@@ -1331,7 +1331,7 @@ metafile = true
 
 [[files]]
 file = "mods/deployer.pw.toml"
-hash = "673255912b8f37bbf2627b6888945c91a2d0933ae2d12442e1852dc7e36d02fd"
+hash = "afe5f5f812f454d2dcaed7832ecc215b0878d299be10472d118814ef62c88a3d"
 metafile = true
 
 [[files]]
@@ -1796,7 +1796,7 @@ metafile = true
 
 [[files]]
 file = "mods/titanium.pw.toml"
-hash = "8eaa1a0c007e003170d2b660a3be1a8e9597005109e3024dcdbc95933fdb0f7c"
+hash = "5470216185196c191b399caccd0d2f6f3c49325b04500b170aa6cb75d639dd19"
 metafile = true
 
 [[files]]

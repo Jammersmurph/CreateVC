@@ -1,13 +1,13 @@
 name = "Create: Deployer API"
-filename = "deployer-1.0.1.jar"
+filename = "deployer-1.0.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/OZhUIuou/versions/zEyRxvp1/deployer-1.0.1.jar"
+url = "https://cdn.modrinth.com/data/OZhUIuou/versions/5MX7TpU0/deployer-1.0.2.jar"
 hash-format = "sha512"
-hash = "dba214608ab5bf701a7baee1ea941fd1c5126da4585c4980c1317aa55b71b9809f922a838530b5f5abc914c93d376f6c522fec124b51f11ceff935e651a28b0e"
+hash = "939db510979374e356c1ca7961b57029ddf1d36f9e6f401ce67d481f9175f6c1ba3154899f11f65fc2c79f4f92a12dbb69fdf805e400643e1a0aad620b704756"
 
 [update]
 [update.modrinth]
 mod-id = "OZhUIuou"
-version = "zEyRxvp1"
+version = "5MX7TpU0"
