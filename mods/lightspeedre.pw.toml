@@ -1,13 +1,13 @@
 name = "LightSpeedRe"
-filename = "lightspeed-1.21.1-2.0.7hotfix.jar"
+filename = "lightspeed-1.21.1-2.0.14.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/niZHUKxZ/versions/Hxbesn2Z/lightspeed-1.21.1-2.0.7hotfix.jar"
+url = "https://cdn.modrinth.com/data/niZHUKxZ/versions/y8KZTmV5/lightspeed-1.21.1-2.0.14.jar"
 hash-format = "sha512"
-hash = "2bb572ad2c8cf05f3a8a0d6289d5c74b621761f272643e9dd7df4aca00c181b9e076f9bb1c2e64cf0e92e67ca6883a5976bbfff1a4734a071c5902f53c4f6510"
+hash = "90923f2cdd2b8e12d9aacfa896b00fcf39195fe2b6b7a1241a3731a50c612e3a49b0521e2d834898c8237296de7e7926e80a52beb6bd77907986cc054b3a486e"
 
 [update]
 [update.modrinth]
 mod-id = "niZHUKxZ"
-version = "Hxbesn2Z"
+version = "y8KZTmV5"
