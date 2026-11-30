@@ -1535,11 +1535,6 @@ hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
 metafile = true
 
 [[files]]
-file = "mods/mapsyncer-for-xaeroworldmap.pw.toml"
-hash = "768e149430144e75aee69f2c0639378c46bfa140de71d34a5ac9f2a6bce727c9"
-metafile = true
-
-[[files]]
 file = "mods/markdownmanual.pw.toml"
 hash = "f16f12f50147b493bc8b321ab26337b78cb892efdcf48cef6ddddefa1d4ea927"
 metafile = true
