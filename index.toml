@@ -1246,7 +1246,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-smart-bounds.pw.toml"
-hash = "7e6cdbf3b08697812e6954426b5e1aa8f3159d48e5b63913d2814a54f62d52dc"
+hash = "14eb7272af04fb3d4a3a5cd93455e245a40e438c9e7fb1b762c8bfda6d8b5576"
 metafile = true
 
 [[files]]
@@ -1331,7 +1331,7 @@ metafile = true
 
 [[files]]
 file = "mods/deployer.pw.toml"
-hash = "afe5f5f812f454d2dcaed7832ecc215b0878d299be10472d118814ef62c88a3d"
+hash = "866ac076b69a26d77b0d245bc1f280eaf14d447f4af12c8dff4018b258b9046f"
 metafile = true
 
 [[files]]
@@ -1361,7 +1361,7 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "e9660fc985eef7df76d990cf5eb9c8c8bfd455371734e14d558952aab7d632b0"
+hash = "adcd983ec0c4db18922364042bc96ba9db4d2b69abdf2f46b069be775a09ee22"
 metafile = true
 
 [[files]]
@@ -1631,7 +1631,7 @@ metafile = true
 
 [[files]]
 file = "mods/open-parties-and-claims.pw.toml"
-hash = "299ed58980f5c02afbaabcc52d5e573e8b8ab0c2c30fd688d6d7e86e7ac6bf6d"
+hash = "a4aeeafd790acf92d91b48c7c3518b6c76100ecebc1e23e8be6dc051a3a29c32"
 metafile = true
 
 [[files]]
