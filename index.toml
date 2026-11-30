@@ -1780,11 +1780,6 @@ hash = "04f06b630fb9479786c6b86696af543d7108b3dba50f651437c865d02e773a0f"
 metafile = true
 
 [[files]]
-file = "mods/spotlights-or-something.pw.toml"
-hash = "3cd14ed2c90f9b648f532eeb27b818e0fd99eb5f72b9771a289803b3191cc0a0"
-metafile = true
-
-[[files]]
 file = "mods/starhud-neoforge.pw.toml"
 hash = "7416a248662b1eac703c16300e9ccda5f44b3a971be8c41706c1c51eeae073ca"
 metafile = true
