@@ -1230,6 +1230,11 @@ hash = "b5c4217d430af59d3243e8717ad09398864b726272e1ded301f182604d704a45"
 metafile = true
 
 [[files]]
+file = "mods/create-offroad-narrow-roads.pw.toml"
+hash = "06688ebcb4d11f3dd8e3805e5207ac6e0a78bbafa880fb0f1ab76f251cf8bbd5"
+metafile = true
+
+[[files]]
 file = "mods/create-ore-excavation.pw.toml"
 hash = "10d3389f72e8e8f78518f5b6786ccec4e62dbad117491d2970e8e1f75e390251"
 metafile = true
