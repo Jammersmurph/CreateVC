@@ -1011,7 +1011,7 @@ metafile = true
 
 [[files]]
 file = "mods/astronautics.pw.toml"
-hash = "5d641d2a3c1ceed4550870c602c3de96d1f60c81b8f239f4c54be6b7d43d0da5"
+hash = "eb0945053373179ce78999a88f2dab6071173aa522049cc9304d07f4b96dab75"
 metafile = true
 
 [[files]]
