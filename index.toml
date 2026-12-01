@@ -1240,11 +1240,6 @@ hash = "10d3389f72e8e8f78518f5b6786ccec4e62dbad117491d2970e8e1f75e390251"
 metafile = true
 
 [[files]]
-file = "mods/create-pocket-sized.pw.toml"
-hash = "e21aa439072c802a71995b5548b966fba7a36ad2863bc14b3c14a05c8b31cd8b"
-metafile = true
-
-[[files]]
 file = "mods/create-propulsion-simulated.pw.toml"
 hash = "50276a346ef873e29358c451a9d5cfc966c25b10ec8d9a39795c597aa5007549"
 metafile = true
@@ -1652,11 +1647,6 @@ metafile = true
 [[files]]
 file = "mods/packupdater.pw.toml"
 hash = "5a2e2ba96d9a4ca5dbe7ac778b846a260134d9e1cb6d619d03ea18e2b6fe276b"
-metafile = true
-
-[[files]]
-file = "mods/pehkui.pw.toml"
-hash = "e5141bf653c820b9967b8be2e3d9d8e83f3b54d0450f0cabe812e00cce481fdf"
 metafile = true
 
 [[files]]
