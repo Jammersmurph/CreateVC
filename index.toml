@@ -1010,11 +1010,6 @@ hash = "21347d7f9c96cebacb7238dbef2670e2906a11572606016c8184e9485947dacc"
 metafile = true
 
 [[files]]
-file = "mods/astronautics.pw.toml"
-hash = "eb0945053373179ce78999a88f2dab6071173aa522049cc9304d07f4b96dab75"
-metafile = true
-
-[[files]]
 file = "mods/azimuth-api.pw.toml"
 hash = "a14aa30b199bcc4fb3b382327be7cabb22ce03d8e780f68c3b8307136f0589d7"
 metafile = true
@@ -1110,6 +1105,16 @@ hash = "a46ca4af9976720616c93d993965bd15317ed82746230c702c55eaf447be88fd"
 metafile = true
 
 [[files]]
+file = "mods/cosmonautics-deep-air.pw.toml"
+hash = "ee0fdf638745dfff92320b76eceef0ada67b2ac1a270dcbb70bc1b309a999d5c"
+metafile = true
+
+[[files]]
+file = "mods/cosmonautics-warp-drive.pw.toml"
+hash = "bba6aadddf73be4ad390c4ef063e805ed2759a85942fad2fc2347f0df995963c"
+metafile = true
+
+[[files]]
 file = "mods/create-aeronautics-climbable-rope.pw.toml"
 hash = "c73ce549af38d330204d65ee56ab8967a52985bb1a91bb1b53ed9abf37a61051"
 metafile = true
@@ -1167,6 +1172,16 @@ metafile = true
 [[files]]
 file = "mods/create-connected.pw.toml"
 hash = "9a8d8543f796a15a67f2e03acb9395cda6eadfe6d6a69a0e5cf479c60b3245ff"
+metafile = true
+
+[[files]]
+file = "mods/create-cosmonatics.pw.toml"
+hash = "1f2d7a0dbc88261f7849be33a7418e5f59ac8408580fbce27b972e2021d87596"
+metafile = true
+
+[[files]]
+file = "mods/create-cosmonautics-expansion.pw.toml"
+hash = "f4d05348f1bfd9b7db937a5572e2ef36caa1ad1c35ef451c973d7fc1ddf534a8"
 metafile = true
 
 [[files]]
