@@ -1600,6 +1600,11 @@ hash = "f1bfac09f701fe8ac07b10bfc3c811e951611c770cd62b4d8b60eb4ead939ef6"
 metafile = true
 
 [[files]]
+file = "mods/more-cosmonautics.pw.toml"
+hash = "2269b5a4f25b2fca0c77c9ab29ef65aa3b7b73b082134089acb5215761297788"
+metafile = true
+
+[[files]]
 file = "mods/mouse-tweaks.pw.toml"
 hash = "dba73eee1ed4ae19f99e37e9055b144d6ca24e6df80ee921d1c9ff9841c947bf"
 metafile = true
