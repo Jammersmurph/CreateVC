@@ -1601,7 +1601,7 @@ metafile = true
 
 [[files]]
 file = "mods/more-cosmonautics.pw.toml"
-hash = "2269b5a4f25b2fca0c77c9ab29ef65aa3b7b73b082134089acb5215761297788"
+hash = "7e78df1af84e556f42f10f185ab09402fd93ac63c894d66aa656458ce6559093"
 metafile = true
 
 [[files]]
