@@ -1,13 +1,13 @@
 name = "Astronautics"
-filename = "astronautics-0.4.jar"
+filename = "astronautics-0.4.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/TD1MS21Z/versions/lNycKUNK/astronautics-0.4.jar"
+url = "https://cdn.modrinth.com/data/TD1MS21Z/versions/NCVK7Aja/astronautics-0.4.1.jar"
 hash-format = "sha512"
-hash = "3cce3f18c0fbfaa4d88999e8a013260f7af4ef21c1ee4ca43b6c8c126c79aaf4319f51b7c62d887b85bdcad137b60263a3aa2d60c752fcc6b1f75aa9cfc98bb9"
+hash = "9e2da6b41a81f41f500a8354b62eb4f41e4fa6842dbb14af20ba4ce57830335d5e3dcb118e4a4619cc47a85c9125b1c35ca86e78eba64cf82c73f231914d40bd"
 
 [update]
 [update.modrinth]
 mod-id = "TD1MS21Z"
-version = "lNycKUNK"
+version = "NCVK7Aja"

@@ -1,13 +1,13 @@
 name = "Aeronautics Player Tilt"
-filename = "aero_player_tilt-0.3.2.jar"
+filename = "aero_player_tilt-0.3.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/R8r1wiW4/versions/ejS5QJiz/aero_player_tilt-0.3.2.jar"
+url = "https://cdn.modrinth.com/data/R8r1wiW4/versions/Uo614S90/aero_player_tilt-0.3.3.jar"
 hash-format = "sha512"
-hash = "254c190d7411785384c3135d37843340998583be6db9a1a6d9c15ec9bd4f3f0905377cc9b833c9fc76f8124486dc24a1fcc8c1a0013519dec3236117c421cdc6"
+hash = "c13c708f768863c7ed31113dcd6014a5b98bf0f3fa06a091d02854092b26cda235ac4fbdca5c5169823aa8ca122d6369684032a155d95cb140f40c9c97a46c33"
 
 [update]
 [update.modrinth]
 mod-id = "R8r1wiW4"
-version = "ejS5QJiz"
+version = "Uo614S90"
