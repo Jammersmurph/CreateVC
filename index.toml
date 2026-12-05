@@ -1271,7 +1271,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-stuff-additions.pw.toml"
-hash = "2c28a5659c4087f347294560056d3cf81a92e0392d183316f8a0b5e058a8bde8"
+hash = "aae7ed23a649dfb7533489eb18f90b32d4b1d78f02bba920727b36b2c17493ba"
 metafile = true
 
 [[files]]
