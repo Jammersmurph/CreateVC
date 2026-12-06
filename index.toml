@@ -1111,7 +1111,7 @@ metafile = true
 
 [[files]]
 file = "mods/cosmonautics-warp-drive.pw.toml"
-hash = "bba6aadddf73be4ad390c4ef063e805ed2759a85942fad2fc2347f0df995963c"
+hash = "3d767328ad4670be80d76cb1763191f4e51a91875bfa41515c7221a37c0eb9e1"
 metafile = true
 
 [[files]]
@@ -1516,12 +1516,12 @@ metafile = true
 
 [[files]]
 file = "mods/ldlib.pw.toml"
-hash = "3babadfb52c34fbffc34031551859d704856fa0c605c9ad602c375c67e8a48a1"
+hash = "10a80a4137ec5edc68bc01534fdab61440bf73d56c528f565d979e8d103ea9bf"
 metafile = true
 
 [[files]]
 file = "mods/lightspeedre.pw.toml"
-hash = "8dd1338cdf39389dc8f21cf87f55e00dfbb69a5dda77a49236bfa222ec969079"
+hash = "5ecc174245096c07d997fa831399dafd60fcd3864d5ffedd4fd996bf6a112d1e"
 metafile = true
 
 [[files]]
