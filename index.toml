@@ -1311,7 +1311,7 @@ metafile = true
 
 [[files]]
 file = "mods/createlazytick.pw.toml"
-hash = "c8405b6b9ede390425944aa7d8a3fc6e284729518f4407ee00bc19067d2a4308"
+hash = "23367b91fd00e4c0cdc75bfd5753135985d608da672a24b2bfa8071a90311ffd"
 metafile = true
 
 [[files]]
@@ -1381,7 +1381,7 @@ metafile = true
 
 [[files]]
 file = "mods/fancymenu.pw.toml"
-hash = "72f26d326ead793f8728f957a7b9976e59a66c4feb26feb6367d822ac50b3670"
+hash = "5b33f133558b601c773c701ee1d2f8b085ddfa63a95a6cb9f272cdf03956e1ac"
 metafile = true
 
 [[files]]
@@ -1506,12 +1506,12 @@ metafile = true
 
 [[files]]
 file = "mods/ldlib.pw.toml"
-hash = "3babadfb52c34fbffc34031551859d704856fa0c605c9ad602c375c67e8a48a1"
+hash = "10a80a4137ec5edc68bc01534fdab61440bf73d56c528f565d979e8d103ea9bf"
 metafile = true
 
 [[files]]
 file = "mods/lightspeedre.pw.toml"
-hash = "8dd1338cdf39389dc8f21cf87f55e00dfbb69a5dda77a49236bfa222ec969079"
+hash = "5ecc174245096c07d997fa831399dafd60fcd3864d5ffedd4fd996bf6a112d1e"
 metafile = true
 
 [[files]]
@@ -1586,7 +1586,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "4023d2b03e2aa543ea666bfdb12fbaa81d921ce1098f12313fcb7a0b15362acd"
+hash = "bb5f6ca342d78b5ca5a1c1fd0d31f0be6af40c0a9355fd5a75ee275c4b93e1c8"
 metafile = true
 
 [[files]]
