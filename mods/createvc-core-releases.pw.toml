@@ -3,13 +3,13 @@ filename = "CreateVC-Core.jar"
 side = "both"
 
 [download]
-url = "https://github.com/Jammersmurph/CreateVC-Core-Releases/releases/download/v1.4.1-build.34.1/CreateVC-Core.jar"
+url = "https://github.com/Jammersmurph/CreateVC-Core-Releases/releases/download/v1.4.1-build.35.1/CreateVC-Core.jar"
 hash-format = "sha256"
-hash = "008dbe49e84d6f9a7fcfd2170a69035e805a2b602a9d6eb3bbc1fecbdb17ec97"
+hash = "d26ce0937c444be2303e759bb94d6628f3aefb1ffb091ebf78aefc6083651a93"
 
 [update]
 [update.github]
 branch = "main"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "Jammersmurph/CreateVC-Core-Releases"
-tag = "v1.4.1-build.34.1"
+tag = "v1.4.1-build.35.1"
