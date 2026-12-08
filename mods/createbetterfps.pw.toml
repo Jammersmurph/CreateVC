@@ -14,4 +14,5 @@ version = "Ky9tEdcm"
 
 [option]
 optional = true
+default = false
 description = "Specifically targets Create rendering with shaders. Low priority without shaders."

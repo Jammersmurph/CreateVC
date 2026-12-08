@@ -14,4 +14,5 @@ version = "bOIG2u1l"
 
 [option]
 optional = true
+default = true
 description = "Dynamic lighting. Off by default in this pack for consistent frame times."
