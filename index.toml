@@ -1026,7 +1026,7 @@ metafile = true
 
 [[files]]
 file = "mods/bits-n-tracks-ce.pw.toml"
-hash = "7e0d875058e27536ffb0928f4c6b93fc569febf5f270290b625bc8cb64d95bfb"
+hash = "708b2f3c63849e62050b8d5eb3d26a1ece40cf67adcac9323facc5761c75a44f"
 metafile = true
 
 [[files]]
@@ -1321,7 +1321,7 @@ metafile = true
 
 [[files]]
 file = "mods/createbetterfps.pw.toml"
-hash = "34d4117ea8ba9c0ac536835d567bea666226551ddeda1b4ec7e5821b18c19ec6"
+hash = "47b22814119188703cd8dcd32b21d12ea972432051516926eed1b2d7d2a22ee0"
 metafile = true
 
 [[files]]
@@ -1331,7 +1331,7 @@ metafile = true
 
 [[files]]
 file = "mods/createvc-core-releases.pw.toml"
-hash = "69120ad96ad46a449fcd14c0bc8a2fa8a0ee3cbbe941b56d43911f1b92a33376"
+hash = "d3979817de0e6d4a3e36dfea81430f5f385d0b10ac3219913928696cf6411ce7"
 metafile = true
 
 [[files]]
@@ -1471,7 +1471,7 @@ metafile = true
 
 [[files]]
 file = "mods/jade.pw.toml"
-hash = "4de3e4a1a49e332c1ad313283e0403c4273b628d634c17a9ff0c9da3d6b67f9a"
+hash = "0a63a47d6ca498aa5b8af8304d397f0a2a9d3d911d48e71a1b949ed9df5e14ab"
 metafile = true
 
 [[files]]
@@ -1511,7 +1511,7 @@ metafile = true
 
 [[files]]
 file = "mods/lambdynamiclights.pw.toml"
-hash = "5b6c4a6f2da837e715eeec9cec4e46b0def3c352f354dceee5f7e42065283db4"
+hash = "d98930b923036a26371312f31d3bc8f27d9f2fc971505f9e5dbffaa1f5ce83ef"
 metafile = true
 
 [[files]]
@@ -1691,7 +1691,7 @@ metafile = true
 
 [[files]]
 file = "mods/punchy-fpa.pw.toml"
-hash = "a36f18ea434a1cfca58de1313644fe4ec8f66da24d586094ec1db48dd1394d96"
+hash = "6d94a9a033901ba708e6b095a4cb0dec9c13a4ca2f082b9c3a969a02ae9b4ea9"
 metafile = true
 
 [[files]]
@@ -1706,7 +1706,7 @@ metafile = true
 
 [[files]]
 file = "mods/resourcify.pw.toml"
-hash = "72b75c125aee339e96885264e722420b5741f5bedac10ca3fba210d71a3a3af4"
+hash = "4d8c05a4355a28c30aa2804bd4839b8795b51d0634572c33d20743786503502b"
 metafile = true
 
 [[files]]

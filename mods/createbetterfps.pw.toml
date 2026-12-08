@@ -1,18 +1,17 @@
 name = "CreateBetterFps"
-filename = "createbetterfps-1.21.1-1.1.5.jar"
+filename = "createbetterfps-1.21.1-1.1.6.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/lMYIHZNH/versions/dxmPYimo/createbetterfps-1.21.1-1.1.5.jar"
+url = "https://cdn.modrinth.com/data/lMYIHZNH/versions/Ky9tEdcm/createbetterfps-1.21.1-1.1.6.jar"
 hash-format = "sha512"
-hash = "d98deec79eefb8e0c8ddda7def8a46f4c66402a213da5242f8ff029f43b844e68914fa31af3c8aed646d131ee9bfac3a63032df399b1f76cc99b5c312f32df24"
+hash = "538565f69192af407ccf63792c4c6adabafeae22dd61faa15090e835588122fb1cd735e2d81fb40e1d0648ff4d22b88717d701480b726c12faa983920264dc9f"
 
 [update]
 [update.modrinth]
 mod-id = "lMYIHZNH"
-version = "dxmPYimo"
+version = "Ky9tEdcm"
 
 [option]
 optional = true
-default = false
 description = "Specifically targets Create rendering with shaders. Low priority without shaders."
