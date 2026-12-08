@@ -1331,7 +1331,7 @@ metafile = true
 
 [[files]]
 file = "mods/createvc-core-releases.pw.toml"
-hash = "d3979817de0e6d4a3e36dfea81430f5f385d0b10ac3219913928696cf6411ce7"
+hash = "696cbbc628031202357b2d685f2437a8cea8dbb5029c05bc6bfe153cb1dbfd4a"
 metafile = true
 
 [[files]]
