@@ -14,4 +14,5 @@ version = "zNpVZU5s"
 
 [option]
 optional = true
+default = false
 description = "VR support (1/6): core VR mod. Requires a VR headset. Enable all six VR mods together."

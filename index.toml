@@ -1836,7 +1836,7 @@ metafile = true
 
 [[files]]
 file = "mods/vivecraft.pw.toml"
-hash = "4ee642cdcfab1a3417aa02085494e194ab15739a877b570cfae9163915aa7407"
+hash = "327e5aaa0c3329a01ac375920d88895d12d028350d746fce6aeba6e37da03d29"
 metafile = true
 
 [[files]]
