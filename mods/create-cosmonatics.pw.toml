@@ -1,0 +1,13 @@
+name = "Create Cosmonautics"
+filename = "cosmonautics-26.12.310.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/micg1iTH/versions/ra9FEsE4/cosmonautics-26.12.310.jar"
+hash-format = "sha512"
+hash = "e35013f491e7ebd32ae4cb0f77152b5c6e392e9392bbc821e11905bf6d2749e2cc09da1116959cbf331ee33a5caf5a388dcd539a9c1488659c6e21b3752a635c"
+
+[update]
+[update.modrinth]
+mod-id = "micg1iTH"
+version = "ra9FEsE4"

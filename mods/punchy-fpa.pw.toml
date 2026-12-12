@@ -1,18 +1,18 @@
 name = "Punchy!"
-filename = "punchy-3.2b-neoforge-1.21.1.jar"
+filename = "punchy-3.2c-neoforge-1.21.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/8aoMKplv/versions/aVZEe0j8/punchy-3.2b-neoforge-1.21.1.jar"
+url = "https://cdn.modrinth.com/data/8aoMKplv/versions/UdhuOSin/punchy-3.2c-neoforge-1.21.1.jar"
 hash-format = "sha512"
-hash = "6f8426512d5ba99e356a151f4c73f85e6d287e6e2c19756b88037f7cf443e758cf2cbfb7964ba8e00ccd3ecb5826b572302e20bf1236e7a6d1e9676d541feb3d"
+hash = "6f51bcc3129dd5a858f468add9891138d9f698c365102821e112f1257012fa8a2b27fb67136f4ec8839577174e37c5cc2c45a0a315fd3474d72408c20b30182e"
 
 [update]
 [update.modrinth]
 mod-id = "8aoMKplv"
-version = "aVZEe0j8"
+version = "UdhuOSin"
 
 [option]
 optional = true
-default = true
 description = "First-person punch animations."
+default = true

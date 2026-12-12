@@ -1,13 +1,13 @@
 name = "FancyMenu"
-filename = "fancymenu_neoforge_3.11.1_MC_1.21.1.jar"
+filename = "fancymenu_neoforge_3.11.2_MC_1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Wq5SjeWM/versions/HzuQBENi/fancymenu_neoforge_3.11.1_MC_1.21.1.jar"
+url = "https://cdn.modrinth.com/data/Wq5SjeWM/versions/5tFSgsvL/fancymenu_neoforge_3.11.2_MC_1.21.1.jar"
 hash-format = "sha512"
-hash = "f0dad494665f0d3afd0ba8776a6fab77cf687d7bb088a1749cc38032568aaa1bdcc1fcb3fa000a8b01fbefaa27ab8af3be41dbf1a91be2b5e65aa543913416f8"
+hash = "f4ad974bbe681c64af221e8f59e8390ba509315af4cb2d6b558cc6d1452879f8214baa9e9b8d3e8d33a31da19d1777c07bd77d5b0c273c9b68554999c0671c72"
 
 [update]
 [update.modrinth]
 mod-id = "Wq5SjeWM"
-version = "HzuQBENi"
+version = "5tFSgsvL"

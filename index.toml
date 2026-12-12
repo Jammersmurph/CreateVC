@@ -1006,11 +1006,6 @@ hash = "21347d7f9c96cebacb7238dbef2670e2906a11572606016c8184e9485947dacc"
 metafile = true
 
 [[files]]
-file = "mods/astronautics.pw.toml"
-hash = "85f923c3eeae89b949694865fb39e69823881ea2f8e1e681e64bb9175efd1417"
-metafile = true
-
-[[files]]
 file = "mods/azimuth-api.pw.toml"
 hash = "a14aa30b199bcc4fb3b382327be7cabb22ce03d8e780f68c3b8307136f0589d7"
 metafile = true
@@ -1027,7 +1022,7 @@ metafile = true
 
 [[files]]
 file = "mods/bits-n-tracks-ce.pw.toml"
-hash = "7e0d875058e27536ffb0928f4c6b93fc569febf5f270290b625bc8cb64d95bfb"
+hash = "708b2f3c63849e62050b8d5eb3d26a1ece40cf67adcac9323facc5761c75a44f"
 metafile = true
 
 [[files]]
@@ -1106,6 +1101,16 @@ hash = "a46ca4af9976720616c93d993965bd15317ed82746230c702c55eaf447be88fd"
 metafile = true
 
 [[files]]
+file = "mods/cosmonautics-deep-air.pw.toml"
+hash = "ee0fdf638745dfff92320b76eceef0ada67b2ac1a270dcbb70bc1b309a999d5c"
+metafile = true
+
+[[files]]
+file = "mods/cosmonautics-warp-drive.pw.toml"
+hash = "3d767328ad4670be80d76cb1763191f4e51a91875bfa41515c7221a37c0eb9e1"
+metafile = true
+
+[[files]]
 file = "mods/create-aeronautics-climbable-rope.pw.toml"
 hash = "c73ce549af38d330204d65ee56ab8967a52985bb1a91bb1b53ed9abf37a61051"
 metafile = true
@@ -1163,6 +1168,16 @@ metafile = true
 [[files]]
 file = "mods/create-connected.pw.toml"
 hash = "9a8d8543f796a15a67f2e03acb9395cda6eadfe6d6a69a0e5cf479c60b3245ff"
+metafile = true
+
+[[files]]
+file = "mods/create-cosmonatics.pw.toml"
+hash = "578098c9d7d6510745b82527a954902a8ed0ae70524e1e4a4a30f39b48382786"
+metafile = true
+
+[[files]]
+file = "mods/create-cosmonautics-expansion.pw.toml"
+hash = "f4d05348f1bfd9b7db937a5572e2ef36caa1ad1c35ef451c973d7fc1ddf534a8"
 metafile = true
 
 [[files]]
@@ -1302,7 +1317,7 @@ metafile = true
 
 [[files]]
 file = "mods/createbetterfps.pw.toml"
-hash = "34d4117ea8ba9c0ac536835d567bea666226551ddeda1b4ec7e5821b18c19ec6"
+hash = "b7918513fb115a442879d33b99cda5862eed4b0f53eb4d36db41e687147debd9"
 metafile = true
 
 [[files]]
@@ -1312,7 +1327,7 @@ metafile = true
 
 [[files]]
 file = "mods/createvc-core-releases.pw.toml"
-hash = "69120ad96ad46a449fcd14c0bc8a2fa8a0ee3cbbe941b56d43911f1b92a33376"
+hash = "696cbbc628031202357b2d685f2437a8cea8dbb5029c05bc6bfe153cb1dbfd4a"
 metafile = true
 
 [[files]]
@@ -1322,7 +1337,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom-player-models.pw.toml"
-hash = "eb782f7993af2d30ddab28203fbc9d520d09dd53e36dd624734bfc7e86b34127"
+hash = "ebbe302b8aedd394bdcdcf9964c5a61f9df424a4dc84f4a40abaa9a6bae4100a"
 metafile = true
 
 [[files]]
@@ -1342,7 +1357,7 @@ metafile = true
 
 [[files]]
 file = "mods/discord-chat-connect.pw.toml"
-hash = "1e3749b17bc51eb2873272019952934b4a82c6aa442c6c6930c3690e37132d39"
+hash = "281cae9616e184002ea2c571e085bdb0c2f9eda022e5b208d3662289319f1cce"
 metafile = true
 
 [[files]]
@@ -1357,17 +1372,17 @@ metafile = true
 
 [[files]]
 file = "mods/entity-culling.pw.toml"
-hash = "aecc12c01b8bcee53cc0a306b41896fc9125e80037d42a7861bd9ebb05f0ace7"
+hash = "c28afaaa2adbb13e703828df7b5f243ab808fa24bf3d7e96a5422d2d0135d0cc"
 metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "adcd983ec0c4db18922364042bc96ba9db4d2b69abdf2f46b069be775a09ee22"
+hash = "a2102d055abf9d16de0aac321ff9aada39c76d91007c846552aca16f6c3d05c0"
 metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "d4d15ce3e1672fcab304cf971524023e3c099f86d67073921adffb6e2ac0d5d0"
+hash = "779e9bfc1649d279c4982068ee4d56c518a835eec4db140b8cb486799b182d3c"
 metafile = true
 
 [[files]]
@@ -1377,7 +1392,7 @@ metafile = true
 
 [[files]]
 file = "mods/fancymenu.pw.toml"
-hash = "5b33f133558b601c773c701ee1d2f8b085ddfa63a95a6cb9f272cdf03956e1ac"
+hash = "dbb62ffcdfe6b30267d22bba9e758a3d5c3a429cc75df5bc4ec7d85af2205a37"
 metafile = true
 
 [[files]]
@@ -1408,11 +1423,6 @@ metafile = true
 [[files]]
 file = "mods/flywheel.pw.toml"
 hash = "ac50470fb00d9beffc25f16f660b5390e3ca876db0260a46b583047f5e4d6757"
-metafile = true
-
-[[files]]
-file = "mods/forgified-fabric-api.pw.toml"
-hash = "981e52e1c4a97465921342f556cced335c6c75cdb050e9fc528d52cf4ff88b79"
 metafile = true
 
 [[files]]
@@ -1457,7 +1467,7 @@ metafile = true
 
 [[files]]
 file = "mods/jade.pw.toml"
-hash = "4de3e4a1a49e332c1ad313283e0403c4273b628d634c17a9ff0c9da3d6b67f9a"
+hash = "0a63a47d6ca498aa5b8af8304d397f0a2a9d3d911d48e71a1b949ed9df5e14ab"
 metafile = true
 
 [[files]]
@@ -1497,7 +1507,7 @@ metafile = true
 
 [[files]]
 file = "mods/lambdynamiclights.pw.toml"
-hash = "5b6c4a6f2da837e715eeec9cec4e46b0def3c352f354dceee5f7e42065283db4"
+hash = "86e614c15dd881689b8809f6a517faeda11cf330e3e45aca3156318041c3dcfc"
 metafile = true
 
 [[files]]
@@ -1507,7 +1517,7 @@ metafile = true
 
 [[files]]
 file = "mods/lightspeedre.pw.toml"
-hash = "5ecc174245096c07d997fa831399dafd60fcd3864d5ffedd4fd996bf6a112d1e"
+hash = "0f8aed867cf59cfcb7cd3ea43f06662992ac20e25909daa167ce157d855e509e"
 metafile = true
 
 [[files]]
@@ -1552,7 +1562,7 @@ metafile = true
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
-hash = "f1fecbcbee6806a14efb3bd38ccf10166b48004967fbe72b6c31224e5e9fc5ea"
+hash = "31d0eea187dfa6496aaacdba12c638c01faa66f5c3fa7deabb59f024e38e6787"
 metafile = true
 
 [[files]]
@@ -1582,7 +1592,12 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "bb5f6ca342d78b5ca5a1c1fd0d31f0be6af40c0a9355fd5a75ee275c4b93e1c8"
+hash = "e76597d2a6e250298c0c377b8541926e12aef59bfe73a6d7b062ee9e5881c798"
+metafile = true
+
+[[files]]
+file = "mods/more-cosmonautics.pw.toml"
+hash = "df0a606e91b0a8a6f4608a243f18eb63d078362c694daaf769a37715e751e37b"
 metafile = true
 
 [[files]]
@@ -1672,7 +1687,7 @@ metafile = true
 
 [[files]]
 file = "mods/punchy-fpa.pw.toml"
-hash = "a36f18ea434a1cfca58de1313644fe4ec8f66da24d586094ec1db48dd1394d96"
+hash = "6d94a9a033901ba708e6b095a4cb0dec9c13a4ca2f082b9c3a969a02ae9b4ea9"
 metafile = true
 
 [[files]]
@@ -1687,7 +1702,7 @@ metafile = true
 
 [[files]]
 file = "mods/resourcify.pw.toml"
-hash = "72b75c125aee339e96885264e722420b5741f5bedac10ca3fba210d71a3a3af4"
+hash = "4d8c05a4355a28c30aa2804bd4839b8795b51d0634572c33d20743786503502b"
 metafile = true
 
 [[files]]
@@ -1817,7 +1832,7 @@ metafile = true
 
 [[files]]
 file = "mods/vivecraft.pw.toml"
-hash = "41fa9ed41f4a2813ebc1dbd9567be1b6d6b89160b812e6366cb377ba2abcbec5"
+hash = "327e5aaa0c3329a01ac375920d88895d12d028350d746fce6aeba6e37da03d29"
 metafile = true
 
 [[files]]

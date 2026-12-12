@@ -1,0 +1,13 @@
+name = "Cosmonautics: Warp Drive"
+filename = "cosmowarp-1.2.0-beta.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hS575ieU/versions/f8pY6pG0/cosmowarp-1.2.0-beta.1.jar"
+hash-format = "sha512"
+hash = "455fd0a3b2e2b05ebd94129dda6992fc62c96ecf7459ef04a8f6d83d9814881abe8a4449f2da0d028238151de59e4f660446c7a4d9fcbd82b705963db60e3703"
+
+[update]
+[update.modrinth]
+mod-id = "hS575ieU"
+version = "f8pY6pG0"
