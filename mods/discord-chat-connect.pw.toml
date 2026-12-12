@@ -1,18 +1,18 @@
 name = "Discord & Chat Images"
-filename = "discord_chat_mod-neoforge-1.21.1-2.8.0.jar"
+filename = "discord_chat_mod-neoforge-1.21.1-2.9.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/yIWYj2mo/versions/Vex9GS2V/discord_chat_mod-neoforge-1.21.1-2.8.0.jar"
+url = "https://cdn.modrinth.com/data/yIWYj2mo/versions/sRj37Hqv/discord_chat_mod-neoforge-1.21.1-2.9.0.jar"
 hash-format = "sha512"
-hash = "221130f959a8f78d406006a3d38dd1a23075c9bd05c7e60025aad8b48775cb7bf3cc74b577bba1d65c078c7a8cd6ee0456f31604dd9ffc3acbbc698e448ecb6a"
+hash = "89d9aa211e9a4ae60f59c2a4de583137b57ac07ce31fca78d84fb49b7668149f838013fa3d48eb465a673f291cb98a24a57a82ec1672e292dbaf3ae4b01ee028"
 
 [update]
 [update.modrinth]
 mod-id = "yIWYj2mo"
-version = "Vex9GS2V"
+version = "sRj37Hqv"
 
 [option]
 optional = true
-default = true
 description = "Display images from Discord and image links in chat."
+default = true
