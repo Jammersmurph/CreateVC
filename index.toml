@@ -959,10 +959,6 @@ file = "config/zume.json5"
 hash = "a6120128f865a9dd3a5d85c65707744547a4090be3bd3555ac25125580900fc2"
 
 [[files]]
-file = "dev-update-preview.md"
-hash = "ac61bbb5ac685a0a87d0c82dc0c009bb8a56dbd54451f6aaf6811c2bff6d2521"
-
-[[files]]
 file = "icon.png"
 hash = "21a8059d1b618d44cade36a2e0e12b3a9b2f1675bc004b079967cff8530cad14"
 
