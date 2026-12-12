@@ -1,15 +1,14 @@
 name = "More-Cosmonautics"
-filename = "more-cosmonautics-0.6.0+main.4.1.504c465.jar"
+filename = "more-cosmonautics-0.6.0+main.6.1.da24e5b.jar"
 side = "both"
 
 [download]
-url = "https://github.com/Jammersmurph/More-Cosmonautics/releases/download/main-0.6.0%2Bmain.4.1.504c465/more-cosmonautics-0.6.0%2Bmain.4.1.504c465.jar"
+url = "https://github.com/Jammersmurph/More-Cosmonautics/releases/download/main-0.6.0%2Bmain.6.1.da24e5b/more-cosmonautics-0.6.0%2Bmain.6.1.da24e5b.jar"
 hash-format = "sha256"
-hash = "1d49cd7b7cb9cbdcc9d091b356ad2f692afd05543edd9999ad3c43cb947f956b"
+hash = "f74a406071f5e2b37fee1f976e0176281cd20df5963caca6323002b1d688e596"
 
 [update]
 [update.github]
-branch = "504c465aee249c875a3fabe65e11f3afc8b3c1fc"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "Jammersmurph/More-Cosmonautics"
-tag = "main-0.6.0+main.4.1.504c465"
+tag = "main-0.6.0+main.6.1.da24e5b"
