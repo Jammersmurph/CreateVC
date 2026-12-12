@@ -75,7 +75,7 @@ preserve = true
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "088e6992bbe70f102edfb2750b9438013041e74f4139ae3e658b3a318a52c8bf"
+hash = "85b1517069eb3ccd232481b377ce91910ae13d9d1d989916214c99267242acb6"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
@@ -1871,7 +1871,7 @@ hash = "c485904b555968caae68f69fe9283aace7956380327818f4ad92fd4ef9d18844"
 
 [[files]]
 file = "options.txt"
-hash = "b0ce5b0110dc6c8d0e7d1214c336e54d765236074c8d5753bbe889d326ebb002"
+hash = "9b495ffcf709afcca7dc91271042168bed425577c4e13a7fb2fd5e512c43413d"
 preserve = true
 
 [[files]]
